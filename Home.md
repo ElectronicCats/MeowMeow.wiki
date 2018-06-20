@@ -1,1 +1,18 @@
-Welcome to the MeowMeow wiki!
+# Manual de Meow Meow
+Bienvenido al Manual del MeowMeow!
+
+Revisión 0.1 Jun 2018
+
+by ElectronicaCats
+
+
+<a href="https://www.tindie.com/stores/electroniccats/?ref=offsite_badges&utm_source=sellers_electroniccats&utm_medium=badges&utm_campaign=badge_large"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-larges.png" alt="I sell on Tindie" width="200" height="104"></a>
+
+#### Agradecimientos Especiales
+Por su gran apoyo para lograr concretar este proyecto
+
+- *Proyectil MX*
+- *Armando Are @ Stickers Game*
+- *Gustavo Merkel*
+
+**¡Gracias!**
