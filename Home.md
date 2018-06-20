@@ -18,3 +18,5 @@ Por su gran apoyo para lograr concretar este proyecto
 - *Gustavo Merkel*
 
 **¡Gracias!**
+
+[[/assets/logo_ec.png]]
