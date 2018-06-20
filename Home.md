@@ -1,5 +1,5 @@
 # Manual de Meow Meow
-Bienvenido al Manual del MeowMeow!
+!Bienvenido al Manual del MeowMeow!
 
 Revisión 0.1 Jun 2018
 
