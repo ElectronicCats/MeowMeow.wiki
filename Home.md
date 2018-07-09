@@ -3,7 +3,7 @@
 
 !Bienvenido al Manual del MeowMeow!
 
-Revisión 0.2 Jun 2018
+Revisión 0.3, 8 Jul 2018
 
 by ElectronicaCats
 
