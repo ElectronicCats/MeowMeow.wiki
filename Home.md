@@ -1,9 +1,9 @@
 # Manual de Meow Meow
 ![MeowMeowLogo](https://github.com/ElectronicCats/MeowMeow/raw/master/meowmeow_logo.png)
 
-!Bienvenido al Manual del MeowMeow!
+!Bienvenido al Manual del MeowMeow¡
 
-Revisión 0.3, 8 Jul 2018
+Revisión 0.4, 12 Nov 2018
 
 by ElectronicaCats
 
