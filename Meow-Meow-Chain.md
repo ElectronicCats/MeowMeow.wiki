@@ -1,12 +1,15 @@
-## Meow Meow Chain
+¿Alguna vez soñaste con crear un gran piano pero las 10 entradas del Meow Meow no son suficientes para ti? ¿o simplemente te gustaría unir el poder de los meow meows? Te presentamos _**"La cadena de Meow Meow"**_
 
+## MakeCode
 
-## Master
+Lo primero que deberas hacer es entrar a MakeCode
+
+### Master
 
 `jacdac.keyboardService.start()`
 
 
-## Link Meow Meow
+### Link Meow Meow
 ```
 enum JacDacMessage {
     message1 = 49434,
