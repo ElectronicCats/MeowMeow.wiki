@@ -4,12 +4,12 @@
 
 Lo primero que deberas hacer es entrar a MakeCode
 
-### Master
+### Meow Meow Host 
 
 `jacdac.keyboardService.start()`
 
 
-### Link Meow Meow
+### Meow Meow Peripheral
 ```
 enum JacDacMessage {
     message1 = 49434,
