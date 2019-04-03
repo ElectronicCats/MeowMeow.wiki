@@ -1,5 +1,5 @@
 # Manual de Meow Meow
-![MeowMeowLogo](https://github.com/ElectronicCats/MeowMeow/raw/master/meowmeow_logo.png)
+![MeowMeowLogo](https://raw.githubusercontent.com/ElectronicCats/MeowMeow/master/Recursos/meowmeow_logo.png)
 
 !Bienvenido al Manual del MeowMeow¡
 
