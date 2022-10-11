@@ -1,8 +1,8 @@
-¿Alguna vez soñaste con crear un gran piano pero las 10 entradas del Meow Meow no son suficientes para ti? ¿o simplemente te gustaría unir el poder de los meow meows? Te presentamos _**"La cadena de Meow Meow"**_
+¿Alguna vez soñaste con crear un gran piano pero las 10 entradas del Meow Meow no son suficientes para ti? ¿o simplemente te gustaría unir el poder de los Meow Meows? Te presentamos _**"La cadena de Meow Meow"**_
 
 ## MakeCode
 
-Lo primero que deberas hacer es entrar a MakeCode
+Lo primero que deberás hacer es entrar a MakeCode
 
 ### Meow Meow Host 
 
