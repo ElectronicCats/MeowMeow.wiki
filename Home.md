@@ -21,7 +21,7 @@ Meow Meow es una tarjeta electrónica que convierte cualquier objeto conductor e
 ***
 
 
-#### Agradecimientos Especiales
+**Agradecimientos Especiales**
 Por su gran apoyo para lograr concretar este proyecto.
 
 - *Proyectil MX*
