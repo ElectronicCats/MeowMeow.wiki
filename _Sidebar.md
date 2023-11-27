@@ -18,3 +18,6 @@
   * [Común a todos los pines](https://github.com/ElectronicCats/MeowMeow/wiki/2.-Tabla-de-Pines#com%C3%BAn-a-todos-los-pines)
   * [¡Cada Pin!](https://github.com/ElectronicCats/MeowMeow/wiki/2.-Tabla-de-Pines#cada-pin)
   * [¡Pines de expansión!](https://github.com/ElectronicCats/MeowMeow/wiki/2.-Tabla-de-Pines#pines-de-expansi%C3%B3n)
+
+* [Programando con MakeCode](https://github.com/ElectronicCats/MeowMeow/wiki/3.-Programando-con-MakeCode)
+  * [Haz tu propia versión de Meow Meow](https://github.com/ElectronicCats/MeowMeow/wiki/3.-Programando-con-MakeCode/haz-tu-propia-versi%C3%B3n-de-meow-meow)
