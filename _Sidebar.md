@@ -41,5 +41,3 @@
   * [Funciona a veces, pero no en otras ocasiones](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#funciona-a-veces-pero-no-en-otras-ocasiones-)
   * [Actualicé mi Meow Meow, mi Meow Meow no responde, no es reconocido por la computadora o lo traté de programar y falló](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#actualic%C3%A9-mi-meow-meow-mi-meow-meow-no-responde-no-es-reconocido-por-la-computadora-o-lo-trat%C3%A9-de-programar-y-fall%C3%B3)
   * [Usando papel aluminio](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#usando-papel-aluminio-)
-
-* [**Meow Meow Chain**](https://github.com/ElectronicCats/MeowMeow/wiki/Meow-Meow-Chain)
