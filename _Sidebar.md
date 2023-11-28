@@ -29,3 +29,17 @@
     * [Selecciona Meow Meow
 ](https://github.com/ElectronicCats/MeowMeow/wiki/4.-Programando-con-Arduino-IDE#selecciona-meow-meow)
   * [Ejemplo](https://github.com/ElectronicCats/MeowMeow/wiki/4.-Programando-con-Arduino-IDE#ejemplo)
+
+* [Programando con CircuitPython](https://github.com/ElectronicCats/MeowMeow/wiki/5.-Programando-con-CircuitPython)
+* [Lista de proyectos con Meow Meow](https://github.com/ElectronicCats/MeowMeow/wiki/6.-Lista-de-proyectos-con-Meow-Meow)
+  * [MakeCode](https://github.com/ElectronicCats/MeowMeow/wiki/6.-Lista-de-proyectos-con-Meow-Meow#makecode)
+  * [Arduino IDE](https://github.com/ElectronicCats/MeowMeow/wiki/6.-Lista-de-proyectos-con-Meow-Meow#arduino)
+
+* [Solución de problemas](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas)
+  * [¡No puedo obtener una tecla presionada!](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#no-puedo-obtener-una-tecla-presionada-)
+  * [¡Una de las teclas no deja de ser presionada una y otra vez! ¿Qué debería hacer?](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#una-de-las-teclas-no-deja-de-ser-presionada-una-y-otra-vez-qu%C3%A9-deber%C3%ADa-hacer-)
+  * [Funciona a veces, pero no en otras ocasiones](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#funciona-a-veces-pero-no-en-otras-ocasiones-)
+  * [Actualicé mi Meow Meow, mi Meow Meow no responde, no es reconocido por la computadora o lo traté de programar y falló](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#actualic%C3%A9-mi-meow-meow-mi-meow-meow-no-responde-no-es-reconocido-por-la-computadora-o-lo-trat%C3%A9-de-programar-y-fall%C3%B3)
+  * [Usando papel aluminio](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#usando-papel-aluminio-)
+
+* [Meow Meow Chain](https://github.com/ElectronicCats/MeowMeow/wiki/Meow-Meow-Chain)
