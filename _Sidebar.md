@@ -35,7 +35,7 @@
   * [MakeCode](https://github.com/ElectronicCats/MeowMeow/wiki/6.-Lista-de-proyectos-con-Meow-Meow#makecode)
   * [Arduino IDE](https://github.com/ElectronicCats/MeowMeow/wiki/6.-Lista-de-proyectos-con-Meow-Meow#arduino)
 
-* [**Solución de problemas**](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas)
+* [**Solución de problemas**](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas-%E2%80%90-Preguntas-frecuentes)
   * [¡No puedo obtener una tecla presionada!](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#no-puedo-obtener-una-tecla-presionada-)
   * [¡Una de las teclas no deja de ser presionada una y otra vez! ¿Qué debería hacer?](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#una-de-las-teclas-no-deja-de-ser-presionada-una-y-otra-vez-qu%C3%A9-deber%C3%ADa-hacer-)
   * [Funciona a veces, pero no en otras ocasiones](https://github.com/ElectronicCats/MeowMeow/wiki/7.-Soluci%C3%B3n-de-problemas#funciona-a-veces-pero-no-en-otras-ocasiones-)
